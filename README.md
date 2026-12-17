@@ -2,7 +2,7 @@
 
 Dada una forma objetivo (un cuadrado, una estrella, un corazón o un fractal clásico), un **algoritmo evolutivo** busca la **regla de un L-system** y el **ángulo de giro** cuyo dibujo mejor se le parece. Está escrito en **MATLAB** sin toolboxes.
 
-Es la práctica 1 de *Softcomputing* (4º curso del Grado en Ingeniería Informática, Universidad de Alcalá, 2026).
+
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2020a%2B-orange)
 ![Sin toolboxes](https://img.shields.io/badge/toolboxes-ninguna-lightgrey)
