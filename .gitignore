@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+octave-workspace
+
+# Resultados de ejecuciones de prueba (los de la memoria sí se versionan)
+resultados/prueba*/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
